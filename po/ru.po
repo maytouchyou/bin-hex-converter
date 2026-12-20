@@ -1,0 +1,95 @@
+# Russian translations for bin-hex-converter package.
+# Copyright (C) 2026 Free Software Foundation, Inc.
+# This file is distributed under the same license as the bin-hex-converter package.
+#  <user@alt.ru>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: bin-hex-converter 0.0.1\n"
+"Report-Msgid-Bugs-To: user@alt.ru\n"
+"POT-Creation-Date: 2026-12-20 15:34+0400\n"
+"PO-Revision-Date: 2026-12-18 10:37+0300\n"
+"Last-Translator:  <user@alt.ru>\n"
+"Language-Team: Russian <gnu@d07.ru>\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
+"%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: src/converter.cpp:129
+msgid "Base "
+msgstr "Основание "
+
+#: src/main.cpp:19
+msgid "Simple bin-hex converter"
+msgstr "Простая программа для конвертирования чисел из разных систем счисления"
+
+#: src/main.cpp:30
+msgid "Usage: "
+msgstr "Использование"
+
+#: src/main.cpp:30
+msgid " [OPTIONS]\n"
+msgstr " [ПАРАМЕТРЫ]\n"
+
+#: src/main.cpp:31
+msgid "Options:\n"
+msgstr "Параметры:\n"
+
+#: src/main.cpp:32
+msgid "  -f, --from   BASE   Source base (default: 10)\n"
+msgstr ""
+"  -f, --from   ОСНОВАНИЕ   Система счисл. из которой конвертируется число "
+"(умолч: 10)\n"
+
+#: src/main.cpp:33
+msgid "  -t, --to     BASE   Destination base (default: 2)\n"
+msgstr ""
+"  -t, --to     ОСНОВАНИЕ   Система счисл. в которую конвертируется число "
+"(умолч: 2)\n"
+
+#: src/main.cpp:34
+msgid "  -n, --number NUM    Number to convert\n"
+msgstr "  -n, --number ЧИСЛО       Конвертируемое число\n"
+
+#: src/main.cpp:35
+msgid "  -h, --help          Show this help message\n"
+msgstr "  -h, --help               Показать справку\n"
+
+#: src/main.cpp:43
+msgid "from"
+msgstr ""
+
+#: src/main.cpp:44
+msgid "to"
+msgstr ""
+
+#: src/main.cpp:45
+msgid "number"
+msgstr ""
+
+#: src/main.cpp:46
+msgid "help"
+msgstr ""
+
+#: src/main.cpp:57
+msgid "Error: --from must be 2..36\n"
+msgstr "Ошибка: значение --to ограничено 2..36\n"
+
+#: src/main.cpp:64
+msgid "Error: --to must be 2..36\n"
+msgstr "Ошибка: значение --to ограничено 2..36\n"
+
+#: src/main.cpp:107
+msgid "Error: --number is required\n"
+msgstr "Ошибка: необходимо задать опцию --number\n"
+
+#: src/main.cpp:114
+msgid "Original value: "
+msgstr "Исходное значение: "
+
+#: src/main.cpp:117
+msgid "Input correct number\n"
+msgstr "Введите корректное число\n"
